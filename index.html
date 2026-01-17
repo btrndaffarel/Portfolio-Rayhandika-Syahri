@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio Website Personal - Rayhandika Syahri"
+    />
+    <title>Portfolio | Rayhandika Syahri - Geotechnical Enthusiast</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="container nav-container">
+        <div class="hamburger" id="hamburger">
+          <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#portfolio">Project</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="profile-img-container">
+            <img src="/IMG/ganteng.jpeg" alt="Foto Profil Rayhandika Syahri" />
+          </div>
+          <h3>Hello, I'm</h3>
+          <h1>Rayhandika Syahri</h1>
+          <h2 class="typing-text">
+            <span id="typing"></span>
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-grid">
+          <!-- TYPING TEXT -->
+          <div class="about-text">
+            <p id="aboutTyping"></p>
+          </div>
+
+          <!-- STATS -->
+          <div class="about-stats">
+            <div class="stat-card reveal-item">
+              <h3>10+</h3>
+              <p>Academic Projects</p>
+            </div>
+
+            <div class="stat-card reveal-item">
+              <h3>3.24</h3>
+              <p>Latest GPA</p>
+            </div>
+
+            <div class="stat-card reveal-item">
+              <h3>Curriculum Vitae</h3>
+              <a
+                href="./DOC/Rayhandika_Syahri_resume.pdf"
+                class="btn cv-btn"
+                download
+              >
+                <i class="fas fa-download"></i>
+                <span>Download</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+
+        <div class="experience-grid">
+          <!-- Experience Card 1 -->
+          <div class="experience-card curtain">
+            <h3>
+              Participant in the 2025 Creation Scientific Research Competition,
+              Gadjah Mada University
+            </h3>
+            <span class="experience-meta">
+              Gadjah Mada University · Aug 2025 – Sep 2025
+            </span>
+            <p>
+              Conducted research related to carbon emissions in GFRP
+              reinforcement, including Life Cycle Analysis (LCA), carbon
+              emission calculations, and academic article writing as part of a
+              national-level scientific competition.
+            </p>
+            <a
+              href="https://www.linkedin.com/in/rayhandika-syahri/details/honors/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn linkedin-btn"
+            >
+              See in LinkedIn
+            </a>
+          </div>
+
+          <!-- Experience Card 2 -->
+          <div class="experience-card curtain">
+            <h3>
+              Verification and Validation Officer – Revitalization Program 2026
+            </h3>
+            <span class="experience-meta">
+              Ministry of Primary and Secondary Education · Dec 2025 – Jan 2026
+            </span>
+            <p>
+              Responsible for verifying and validating primary school
+              infrastructure and administrative data to support the 2026
+              Elementary School Revitalization Program, ensuring data accuracy
+              for large-scale rehabilitation planning.
+            </p>
+            <a
+              href="https://www.linkedin.com/in/rayhandika-syahri/details/experience/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn linkedin-btn"
+            >
+              See in LinkedIn
+            </a>
+          </div>
+
+          <!-- Experience Card 3 -->
+          <div class="experience-card curtain">
+            <h3>Participant of ICEE ITB 2026 Geotechnical Competition</h3>
+            <span class="experience-meta">
+              Institut Teknologi Bandung · Sep 2025 – Dec 2025
+            </span>
+            <p>
+              Conducted case studies on land subsidence problems, including soil
+              improvement analysis, cost estimation, and monitoring system
+              planning as part of a geotechnical engineering competition.
+            </p>
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn linkedin-btn"
+            >
+              See in LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project -->
+    <section id="portfolio" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">Project</h2>
+
+        <div class="portfolio-grid">
+          <!-- Project 1 -->
+          <div
+            class="project-card project-animate"
+            data-images='[
+              "/IMG/project 1.jpg",
+              "/IMG/project 1.2.jpg",
+              "/IMG/project 1.3.jpg",
+              "/IMG/project 1.4.jpg",
+              "/IMG/project 1.5.jpg"
+            ]'
+          >
+            <div class="project-image"></div>
+            <div class="project-info">
+              <h3>High-Rise Building Structural Design</h3>
+              <p>
+                Comprehensive structural design of a reinforced concrete
+                high-rise building, including BIM modeling, structural analysis,
+                and photorealistic visualization.
+              </p>
+              <button class="btn linkedin-btn project-btn" data-project="1">
+                Detail
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div
+            class="project-card project-animate"
+            data-images='[
+              "/IMG/project 2.jpg",
+              "/IMG/project 2.1.jpg",
+              "/IMG/project 2.2.jpg",
+              "/IMG/project 2.3.jpg",
+              "/IMG/project 2.4.jpg"
+            ]'
+          >
+            <div class="project-image"></div>
+            <div class="project-info">
+              <h3>Steel Warehouse Structural Design</h3>
+              <p>
+                Design and analysis of a steel warehouse structure, including
+                composite beams, floordeck systems, and detailed bolted
+                connection calculations.
+              </p>
+              <button class="btn linkedin-btn project-btn" data-project="2">
+                Detail
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div
+            class="project-card project-animate"
+            data-images='[
+              "/IMG/project 3.jpg",
+              "/IMG/project 3.1.jpg",
+              "/IMG/project 3.2.jpg",
+              "/IMG/project 3.3.jpg"
+            ]'
+          >
+            <div class="project-image"></div>
+            <div class="project-info">
+              <h3>Steel Roof Truss Structural Design</h3>
+              <p>
+                Structural analysis and detailing of a steel roof truss system,
+                including member design, connection analysis, and AutoCAD
+                working drawings.
+              </p>
+              <button class="btn linkedin-btn project-btn" data-project="3">
+                Detail
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div
+            class="project-card project-animate"
+            data-images='[
+              "/IMG/project 4.jpg",
+              "/IMG/project 4.1.jpg",
+              "/IMG/project 4.2.jpg",
+              "/IMG/project 4.3.jpg",
+              "/IMG/project 4.4.jpg",
+              "/IMG/project 4.5.jpg"
+            ]'
+          >
+            <div class="project-image"></div>
+            <div class="project-info">
+              <h3>Mall Bathroom Plumbing System Design</h3>
+              <p>
+                Technical and economic design of plumbing systems for shopping
+                mall restrooms, including fixture unit analysis, pipe sizing,
+                and cost estimation.
+              </p>
+              <button class="btn linkedin-btn project-btn" data-project="4">
+                Detail
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="social-links">
+          <a
+            href="https://www.instagram.com/rayhndikaa"
+            target="_blank"
+            aria-label="Instagram"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/rayhandika-syahri"
+            target="_blank"
+            aria-label="LinkedIn"
+          >
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+
+          <a href="mailto:rayhandika93@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="project-modal" id="projectModal">
+      <div class="project-modal-content">
+        <button class="modal-close" id="closeModal">&times;</button>
+
+        <!-- Title (dynamic) -->
+        <h3 id="modalTitle"></h3>
+
+        <!-- Image Gallery (dynamic) -->
+        <div class="project-gallery" id="modalGallery"></div>
+
+        <!-- Description (dynamic) -->
+        <p id="modalDescription"></p>
+
+        <!-- Skills (dynamic) -->
+        <p class="project-skills" id="modalSkills"></p>
+
+        <button class="btn linkedin-btn project-detail-btn">
+          Close Detail
+        </button>
+      </div>
+    </div>
+
+    <!-- Image Lightbox -->
+    <div class="image-lightbox" id="imageLightbox">
+      <button class="lightbox-close" id="closeLightbox">&times;</button>
+      <img id="lightboxImage" src="" alt="Full Preview" />
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
